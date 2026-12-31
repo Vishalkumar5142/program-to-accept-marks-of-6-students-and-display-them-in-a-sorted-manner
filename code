@@ -1,0 +1,20 @@
+Write a program to accept marks of 6 students and display them in a sorted 
+#manner 
+
+student1=int(input("enter marks first student:"))
+student2=int(input("enter marks second student:"))
+student3=int(input("enter marks third student:"))
+student4=int(input("enter marks fourth student:"))
+student5=int(input("enter marks fifth  student:"))
+student6=int(input("enter marks sixth student:"))
+
+list=[student1,student2,student3,student4,student5,student6]
+list=sorted(list)
+print(list)
+
+      
+  
+
+        
+
+
